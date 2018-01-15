@@ -3,3 +3,7 @@
 2. Create a branch in this format [your name]/[new-branch-name] like `sam/test/new-branch`
 
    ![](https://goo.gl/8jraRd)
+
+3. it will look like this in sourcetree
+
+![](https://i.imgur.com/JgjJCZh.png)
