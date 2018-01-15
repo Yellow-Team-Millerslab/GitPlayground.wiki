@@ -2,9 +2,9 @@
 
 2. Tools > Options > Authentication > Add 
 
-  * A modal should pop up here. `Select Github` and click `Refresh OAuth Token` 
+   * A modal should pop up here. `Select Github` and click `Refresh OAuth Token` 
 
-  * You should see the Github login page showing in your browser. 
+   * You should see the Github login page showing in your browser. 
 
     ![gif](https://i.imgur.com/aLSLxRI.gif)
 
