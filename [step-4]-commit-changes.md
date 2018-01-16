@@ -14,3 +14,6 @@
 6. After commit, you can click `sync` to go to synchronization tab and click `push` on Outgoing Commits.
 
      ![](https://goo.gl/g6xkRc)
+
+7. Go to project home on [Github](https://github.com/MillersProfessionalImaging/GitPlayground) to verify the changes.
+
