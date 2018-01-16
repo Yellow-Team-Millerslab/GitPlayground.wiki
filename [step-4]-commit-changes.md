@@ -9,7 +9,8 @@
 5. Enter commit message like this format [category name]: [message]. ex: test: new commit 
 
    * It is a [convention](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#commits) broadly accepted by open source community 
+     ![](https://goo.gl/2Dh2DW)
 
-6. After commit, you can click `sync` to pull the changes from remote and push the commit you just did.
+6. After commit, you can click `sync` to go to synchronization tab and click `push` on Outgoing Commits.
 
-![](https://goo.gl/2Dh2DW)
+     ![](https://goo.gl/g6xkRc)
