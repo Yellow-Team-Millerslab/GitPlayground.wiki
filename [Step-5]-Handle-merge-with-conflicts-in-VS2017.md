@@ -44,3 +44,5 @@ You can select your merge and diff tool. Here we use VS2017 built-in feature.
 The whole process:
 
 ![](https://i.imgur.com/MDQa3FC.gif)
+
+[ref](https://teamtreehouse.com/library/resolving-conflicts)
