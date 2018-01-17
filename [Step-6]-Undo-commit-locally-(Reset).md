@@ -1,4 +1,4 @@
-
+![](https://www.atlassian.com/dam/jcr:5c4cb0f2-856c-4d39-b014-9340ef1d05e4/hero.svg) [ref](https://www.atlassian.com/git/tutorials/undoing-changes/git-reset)
 
 After step 5, let's say the merge commit was a mistake. We want to undo it.
 
