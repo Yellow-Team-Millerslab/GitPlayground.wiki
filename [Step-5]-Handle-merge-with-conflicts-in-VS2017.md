@@ -1,4 +1,4 @@
-You can select your merge and diff tool. Here we use VS2017 built-in feature.
+You can select your merge and diff tool. Here we use VS2017 built-in feature. ([See how to do it in SourceTree](https://confluence.atlassian.com/get-started-with-sourcetree/merge-changes-from-one-branch-to-another-git-847359121.html))
 
 1. Create another branch from master just like what we have done in step 4 and make some change in `readme.md` and commit it. It should look like this. There are 2 branches in sam/test/commit. Current branch commit2 is checkout.
 
