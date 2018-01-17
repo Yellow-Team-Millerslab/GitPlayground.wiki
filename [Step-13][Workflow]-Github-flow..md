@@ -9,3 +9,5 @@ GitHub Flow is a lightweight, branch-based workflow that supports teams and proj
 3. Create a pull request. [Step 11](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-11%5D-Create-Pull-Request) (note: try to merge with the latest code from master first before creating a pull request)
 
 4. Discuss the pull request with team and Project Administrator can merge it 
+
+5. Project admin merge the pull request and tag it if it needs to be released.
