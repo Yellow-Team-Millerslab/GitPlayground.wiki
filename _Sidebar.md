@@ -1,7 +1,7 @@
 * General Operations
   * [Clone](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-1%5D-Clone-the-repo-from-VS2017)
   * [Branch](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-2%5D-Create-new-branch-in-VS2017)
-  * [Branch in Sourcetree](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-2%5D%5BSourceTree%5D-Create-a-new-branch)
+  * [Branch in SourceTree](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-2%5D%5BSourceTree%5D-Create-a-new-branch)
   * [Delete branches](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-3%5D-Delete-a-branch)
   * [Commit](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-4%5D-Commit-changes)
   * [Merge](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-5%5D-Handle-merge-with-conflicts-in-VS2017)
