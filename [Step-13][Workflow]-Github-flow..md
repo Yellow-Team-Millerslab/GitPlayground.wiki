@@ -11,3 +11,5 @@ GitHub Flow is a lightweight, branch-based workflow that supports teams and proj
 4. Discuss the pull request with team and Project Administrator can merge it 
 
 5. Project admin merge the pull request and tag it if it needs to be released.
+
+more detail: [ref](https://guides.github.com/activities/hello-world/)
