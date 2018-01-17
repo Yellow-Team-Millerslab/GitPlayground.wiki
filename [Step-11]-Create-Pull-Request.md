@@ -18,3 +18,6 @@ It is one of the important steps in the [Github workflow](https://guides.github.
    ![](https://i.imgur.com/KMNhtKQ.png)
 
 5. Go to [Github](https://github.com/MillersProfessionalImaging/GitPlayground/pulls) to verify the Pull Request.
+
+The whole process
+![](https://i.imgur.com/JBUOyNK.gif)
