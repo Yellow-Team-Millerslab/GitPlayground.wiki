@@ -1,3 +1,5 @@
+
+
 After step 5, let's say the merge commit was a mistake. We want to undo it.
 
 1. Go to `Synchronization` tab, click `Actions > View History`
@@ -14,7 +16,7 @@ After step 5, let's say the merge commit was a mistake. We want to undo it.
    * Keep Changes, which means the commit will be removed but the change is still there in your workplace 
    * Delete Changes, which means the commit and changes will be removed.
 
-   [ref](https://stackoverflow.com/a/3528483/667767)
+   Need more info? [ref](https://stackoverflow.com/a/3528483/667767)
  
    ![](https://i.imgur.com/9kICZlA.png)
 
