@@ -23,3 +23,10 @@ The whole process
 ![](https://i.imgur.com/ORi6ysB.gif)
 
 [ref](https://stackoverflow.com/a/5480292/667767)
+
+Related Commands:
+
+* git tag
+* git tag [tagname]
+* git tag [tagname] -a
+* git tag [tagname] -d
