@@ -17,3 +17,4 @@
 
 7. Go to project home on [Github](https://github.com/MillersProfessionalImaging/GitPlayground) to verify the changes.
 
+[Commit in SourceTree](https://confluence.atlassian.com/get-started-with-sourcetree/commit-and-push-a-change-git-847359114.html)
