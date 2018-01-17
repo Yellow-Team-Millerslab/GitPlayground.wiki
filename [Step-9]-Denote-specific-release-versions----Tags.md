@@ -19,5 +19,7 @@ Use case:
 
    Do it in command line:  `git tag --delete TAG_NAME`
 
+The whole process
+![](https://i.imgur.com/ORi6ysB.gif)
 
 [ref](https://stackoverflow.com/a/5480292/667767)
