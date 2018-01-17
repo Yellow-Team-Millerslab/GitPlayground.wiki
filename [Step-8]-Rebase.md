@@ -23,6 +23,13 @@ Here is a good [reference](https://www.atlassian.com/git/tutorials/merging-vs-re
 
     ![](https://i.imgur.com/7ffKQog.png)
 
+
+Note: if there are conflicts, you can either merge or abort this operation.
+
+command-line: `git rebase --abort`
+
+
+
 The whole process
 
 ![](https://i.imgur.com/SFPRADi.gif)
