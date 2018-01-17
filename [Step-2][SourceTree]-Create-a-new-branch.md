@@ -7,3 +7,4 @@
 ![](https://goo.gl/JVYHMM)
 
 more info: [ref](https://confluence.atlassian.com/bitbucket/use-sourcetree-branches-to-merge-an-update-732268925.html)
+[official tutorial](https://confluence.atlassian.com/get-started-with-sourcetree/create-and-push-a-branch-to-the-remote-repository-git-847359118.html)
