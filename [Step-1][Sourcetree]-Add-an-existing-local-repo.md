@@ -13,7 +13,7 @@
 
 4. Click `Add` to add `GitPlayground` repo to our Millerslab bookmark.
 
-More info: [ref](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-1%5D%5BSourcetree%5D-Add-an-existing-local-repo)
+More info: [Get started with Sourcetree](https://confluence.atlassian.com/get-started-with-sourcetree/get-started-with-sourcetree-847359026.html)
 
 ![gif](https://i.imgur.com/oje59sz.gif)
 
