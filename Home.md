@@ -9,7 +9,7 @@ Here are steps that demonstrate the day-to-day operations. Every step has a <1 m
 * [[Step 3] Delete a branch](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-3%5D-Delete-a-branch)
 * [[Step 4] Commit changes](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-4%5D-Commit-changes)
 * [[Step 5] Handle merge with conflicts in VS2017](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-5%5D-Handle-merge-with-conflicts-in-VS2017)
-* [[Step 6] Undo commit locally (Reset)](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-6%5D-Undo-commit-locally-(Reset))
+* [[Step 6] Undo a commit locally (Reset)](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-6%5D-Undo-a-commit-locally-(Reset))
 * [[Step 7] Merge the part you need with Cherry pick](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-7%5D-Merge-the-part-you-need--with--Cherry-pick)
 * [[Step 7][SourceTree] Merge the part you need with Cherry pick](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-7%5D%5BSourceTree%5D-Merge-the-part-you-need-with-Cherry-pick)
 * [[Step 8] Avoid unnecessary merge with Rebase](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-8%5D-Avoid-unnecessary-merge-with-Rebase)
