@@ -41,4 +41,10 @@ The whole process
 
 ![](https://i.imgur.com/1B2dnhk.gif)
 
+Related Commands:
+
+* git reset --hard "HEAD^"
+* git reset --soft "HEAD^"
+* git reset --hard ORIG_HEAD
+* git commit --amend
    
