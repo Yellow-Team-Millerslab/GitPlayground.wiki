@@ -22,7 +22,7 @@ Currently, we have 2 branches under test. `Checkout` one of them.
 
 5. Right-click on the stash record in `STASHES` and click `Apply Stash...`
 
-![](https://i.imgur.com/eTs71W2.png)
+   ![](https://i.imgur.com/eTs71W2.png)
 
 6. Check `File Status`, readme.md file should have the same change you made before.
 
