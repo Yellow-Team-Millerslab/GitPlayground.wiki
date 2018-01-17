@@ -5,7 +5,7 @@
   * [Delete branches](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-3%5D-Delete-a-branch)
   * [Commit](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-4%5D-Commit-changes)
   * [Merge](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-5%5D-Handle-merge-with-conflicts-in-VS2017)
-  * [Reset](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-6%5D-Undo-commit-locally-(Reset))
+  * [Reset](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-6%5D-Undo-a-commit-locally-(Reset))
   * [Tag](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-9%5D-Denote-specific-release-versions-with-Tags)
   * [Tag in SourceTree](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-9%5D%5BSourceTree%5D-Denote-specific-release-versions-Tags)
 * Advance Operations
