@@ -3,7 +3,7 @@ Welcome to the GitPlayground wiki!
 Here are steps that demonstrate the day-to-day operations. Every step has a <1 minute-ish gif showing operations of the step.
 
 * [[Step 1] Clone the repo from VS2017](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-1%5D-Clone-the-repo-from-VS2017)
-* [[Step 1][optional] Load in Sourcetree](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-1%5D%5Boptional%5D-Load-in-Sourcetree)
+* [[Step 1][Sourcetree] Add an existing local repo](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-1%5D%5BSourcetree%5D-Add-an-existing-local-repo)
 * [[Step 2] Create new branch in VS2017](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-2%5D-Create-new-branch-in-VS2017)
 * [[Step 2][SourceTree] Create a new branch](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-2%5D%5BSourceTree%5D-Create-a-new-branch)
 * [[Step 3] Delete a branch](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-3%5D-Delete-a-branch)
