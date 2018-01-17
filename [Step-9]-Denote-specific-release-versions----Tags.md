@@ -18,3 +18,6 @@ Use case:
 4. To remove the tag
 
    Do it in command line:  `git tag --delete TAG_NAME`
+
+
+[ref](https://stackoverflow.com/a/5480292/667767)
