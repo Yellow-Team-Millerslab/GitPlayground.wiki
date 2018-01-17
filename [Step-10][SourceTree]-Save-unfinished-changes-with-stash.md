@@ -29,3 +29,16 @@ Currently, we have 2 branches under test. `Checkout` one of them.
 The whole process:
 ![](https://i.imgur.com/7MbiTXv.gif)
 
+Relate commands:
+
+* git stash
+* git stash -u
+* git stash save
+* git stash save -u
+* git stash list
+* git stash pop
+* git stash apply
+* git stash pop "stash@{id}"
+* git stash apply "stash@{id}"
+* git stash drop "stash@{id}"
+* git stash clear
