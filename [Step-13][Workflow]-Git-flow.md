@@ -1,4 +1,4 @@
-[ref](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+[Ref](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
 1. Always have Develop and Master Branches. (**Project admin** should set develop branch as default branch)
 
@@ -26,4 +26,4 @@ Release Branch:
    * Make some changes and create a pull request.
    * **Project admin** merge it back to `master` and `develop` branch (or the current `release` branch) 
 
-
+Here is the testing repo for this workflow [GitPlayGround-Git-Flow](https://github.com/Sam-Lin-MillersLab/GitPlayGround-Git-Flow)
