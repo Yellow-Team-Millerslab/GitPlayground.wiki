@@ -8,6 +8,10 @@ become this ![](https://wac-cdn.atlassian.com/dam/jcr:5b153a22-38be-40d0-aec8-5f
 
 Here is a good [reference](https://www.atlassian.com/git/tutorials/merging-vs-rebasing) if you decide to use this feature.
 
+Explain Rebase vs Merge in 1 picture
+
+![](https://pbs.twimg.com/media/DJU3Hf6V4AArO86.jpg:large)
+
 1. Currently we have 2 branches from `master`. Checkout `master` branch and edit `.gitignore` file and commit it as `fix: update git ignore`. It would be like this if you use SourceTree to review the graph of branches.
     ![](https://i.imgur.com/Di2mgxY.png)
 
