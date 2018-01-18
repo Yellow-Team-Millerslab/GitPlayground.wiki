@@ -20,3 +20,7 @@ This is not supported in VS2017 or SourceTree, so only can do this in command.
 
 3. Back to the original folder `GitPlayGround`, and make some changes and commit. In SourceTree, you can see the commit in both places. 
 
+Related Commands:
+
+* git worktree list
+* git worktree add -b [path] [branch name]
