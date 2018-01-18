@@ -14,15 +14,15 @@ Setup Diff/Merge tool by using VS2017 Tool
 
 * For Diff Tool: 
 
-Commands:
-`C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\vsDiffMerge.exe`
+  Commands:
+   `C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\vsDiffMerge.exe`
 
-Arguments:
-`"$LOCAL" "$REMOTE" //t`
+   Arguments:
+   `"$LOCAL" "$REMOTE" //t`
 
 * For Merge Tool
-Commands:
-`C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\vsDiffMerge.exe`
+   Commands:
+   `C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer\vsDiffMerge.exe`
 
-Arguments:
-`"$REMOTE" "$LOCAL" "$BASE" "$MERGED" //m`
+   Arguments:
+   `"$REMOTE" "$LOCAL" "$BASE" "$MERGED" //m`
