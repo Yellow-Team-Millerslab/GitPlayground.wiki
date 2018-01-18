@@ -44,3 +44,6 @@ You can select your merge and diff tool. Here we use VS2017 built-in feature. ([
 The whole process:
 
 ![](https://i.imgur.com/MDQa3FC.gif)
+
+
+[Do it in SourceTree](http://www.bogotobogo.com/cplusplus/Git/Git_GitHub_Source_Tree_2_Branching_Merging.php)
