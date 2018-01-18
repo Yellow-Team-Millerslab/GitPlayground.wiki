@@ -27,3 +27,6 @@ Release Branch:
    * **Project admin** merge it back to `master` and `develop` branch (or the current `release` branch) 
 
 Here is the testing repo for this workflow [GitPlayGround-Git-Flow](https://github.com/Sam-Lin-MillersLab/GitPlayGround-Git-Flow)
+
+
+[Use Git Flow with SourceTree](http://www.bogotobogo.com/cplusplus/Git/Git_GitHub_Source_Tree_3_Git_WorkFlow.php)
