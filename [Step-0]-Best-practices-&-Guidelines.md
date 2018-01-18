@@ -8,8 +8,12 @@
 
 [Ref](http://sethrobertson.github.io/GitBestPractices/)
 
+
+
 Some useful terms
-**master**: this is the main code branch, equivalent to default in Mercurial. Branches are generally created off of master.
+
+
+**master**: this is the main code branch, equivalent to `default` in Mercurial. Branches are generally created off of master.
 
 **origin**: the default remote repository that all your branches are pulled from and pushed to. This is defined when you execute the initial git clone command.
 
