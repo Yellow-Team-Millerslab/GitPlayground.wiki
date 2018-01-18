@@ -1,3 +1,5 @@
+[READ FIRST](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-0%5D-Best-practices-&-Guidelines)
+
 * General Operations
   * [Clone](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-1%5D-Clone-the-repo-from-VS2017)
   * [Branch](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-2%5D-Create-new-branch-in-VS2017)
