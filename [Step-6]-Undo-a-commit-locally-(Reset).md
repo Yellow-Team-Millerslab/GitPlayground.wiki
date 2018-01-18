@@ -43,6 +43,8 @@ The whole process
 
 ![](https://i.imgur.com/1B2dnhk.gif)
 
+[Do it in SourceTree](http://www.bogotobogo.com/cplusplus/Git/Git_GitHub_Source_Tree_4_Reset.php)
+
 Related Commands:
 
 * git reset --hard "HEAD^"
