@@ -27,3 +27,5 @@ Other tutorials:
 
 * [Github Guides](https://guides.github.com/)
 * [Become a git guru](https://www.atlassian.com/git/tutorials)
+* [Try Git (Learn Git in 15 minutes)](https://www.codeschool.com/courses/try-git)
+* [Pro Git Book](https://git-scm.com/book/en/v2)
