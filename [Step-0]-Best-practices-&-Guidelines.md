@@ -23,4 +23,7 @@ Some useful terms
 
 **rebase**: the process by which you cut off the changes made in your local branch, and graft them onto the end of another branch.
 
+Other tutorials:
 
+* [Github Guides](https://guides.github.com/)
+* [Become a git guru](https://www.atlassian.com/git/tutorials)
