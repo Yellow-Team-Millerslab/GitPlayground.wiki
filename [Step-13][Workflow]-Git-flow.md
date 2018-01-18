@@ -1,6 +1,6 @@
 [ref](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
-1. Always have Develop and Master Branches
+1. Always have Develop and Master Branches. (**Project admin** should set develop branch as default branch)
 
 ![](https://wac-cdn.atlassian.com/dam/jcr:2bef0bef-22bc-4485-94b9-a9422f70f11c/02%20(2).svg?cdnVersion=jh)
 
