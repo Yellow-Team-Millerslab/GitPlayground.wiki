@@ -8,7 +8,9 @@
 
 [Ref](http://sethrobertson.github.io/GitBestPractices/)
 
-
+* Follow the naming convention 
+  * [Commit](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#commits)
+  * [Branch](https://stackoverflow.com/questions/273695/git-branch-naming-best-practices/6065944#6065944)
 
 Some useful terms
 
