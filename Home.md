@@ -15,7 +15,7 @@ Here are steps that demonstrate the day-to-day operations. Every step has a <1 m
 * [[Step 8] Avoid unnecessary merge with Rebase](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-8%5D-Avoid-unnecessary-merge-with-Rebase)
 * [[Step 8][SourceTree] Avoid unnecessary merge with Rebase](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-8%5D%5BSourceTree%5D-Avoid-unnecessary-merge-with-Rebase)
 * [[Step 9] Denote specific release versions with Tags](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-9%5D-Denote-specific-release-versions-with-Tags)
-* [[Step 9][SourceTree] Denote specific release versions Tags](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-9%5D%5BSourceTree%5D-Denote-specific-release-versions-Tags)
+* ([Step 9][SourceTree] Denote specific release versions Tags)[https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-9%5D%5BSourceTree%5D-Denote-specific-release-versions-Tags]
 * ([Step 10][SourceTree] Save unfinished changes with stash)[https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-10%5D%5BSourceTree%5D-Save-unfinished-changes-with-stash]
 * [[Step 11] Create Pull Request](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-11%5D-Create-Pull-Request)
 * [[Step 12] Merge a pull request](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-12%5D-Merge-a-pull-request)
