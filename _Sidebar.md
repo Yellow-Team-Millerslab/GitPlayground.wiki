@@ -19,6 +19,7 @@
   * [Cherry Pick in SourceTree](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-7%5D%5BSourceTree%5D-Merge-the-part-you-need-with-Cherry-pick)
   * [Rebase](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-8%5D-Avoid-unnecessary-merge-with-Rebase)
   * [Rebase in SourceTree](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-8%5D%5BSourceTree%5D-Avoid-unnecessary-merge-with-Rebase)
+  * [Multiple Workplace](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-14%5D-Multiple-Work-place)
 
 * Workflow
   * [Github Flow](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-13%5D%5BWorkflow%5D-Github-flow.)
