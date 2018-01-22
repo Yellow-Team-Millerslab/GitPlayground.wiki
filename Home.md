@@ -22,3 +22,4 @@ Here are steps that demonstrate the day-to-day operations. Every step has a <1 m
 * [[Step 12] Merge a pull request](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-12%5D-Merge-a-pull-request)
 * [[Step 13][Workflow] Git flow](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-13%5D%5BWorkflow%5D-Git-flow)
 * [[Step 13][Workflow] Github flow.](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-13%5D%5BWorkflow%5D-Github-flow.)
+* [[Step 14] Multiple Work Place](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-14%5D-Multiple-Work-place)
