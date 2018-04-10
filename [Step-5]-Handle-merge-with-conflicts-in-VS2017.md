@@ -47,4 +47,5 @@ The whole process:
 
 
 [Do it in SourceTree](http://www.bogotobogo.com/cplusplus/Git/Git_GitHub_Source_Tree_2_Branching_Merging.php)
+
 [Using Visual Studio as diff/merge tool in Git and SourceTree](https://blog.dudak.me/2016/using-visual-studio-as-diffmerge-tool-in-sourcetree/)
