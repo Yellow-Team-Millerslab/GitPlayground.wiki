@@ -1,3 +1,4 @@
+# Commit in VS
 1. create a new branch from `master` like `sam/test/commit`
 
 2. open `GitPlayground` folder in VS2017
@@ -17,4 +18,8 @@
 
 7. Go to project home on [Github](https://github.com/MillersProfessionalImaging/GitPlayground) to verify the changes.
 
-[Commit in SourceTree](https://confluence.atlassian.com/get-started-with-sourcetree/commit-and-push-a-change-git-847359114.html)
+# Commit in Git Extension
+1. https://www.youtube.com/watch?v=B8uvje6X7lo
+
+# Commit in SourceTree
+1. https://confluence.atlassian.com/get-started-with-sourcetree/commit-and-push-a-change-git-847359114.html
