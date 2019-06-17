@@ -2,6 +2,12 @@ Welcome to the GitPlayground wiki!
 
 Here are steps that demonstrate the day-to-day operations. Every step has a <1 minute-ish gif showing operations of the step.
 
+Recommend Software:
+
+1. VS Team explorer (come with Visual Studio)
+2. [Git Extension](https://github.com/gitextensions/gitextensions/releases)
+3. Source Tree 
+
 * [[Step 0] Best practices & Guidelines](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-0%5D-Best-practices-&-Guidelines)
 * [[Step 1] Clone the repo from VS2017](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-1%5D-Clone-the-repo-from-VS2017)
 * [[Step 1][Sourcetree] Add an existing local repo](https://github.com/MillersProfessionalImaging/GitPlayground/wiki/%5BStep-1%5D%5BSourcetree%5D-Add-an-existing-local-repo)
