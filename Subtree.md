@@ -36,7 +36,6 @@ If you want to pull in any new commits to the subtree from the remote, issue the
 If you make a change to anything in `subtreeDirectory` the commit will be stored in the **host repository** and its logs. That is the biggest change from submodules.
 
 If you now want to update the subtree remote repository with that commit, you must run the same command, excluding `--squash` and replacing `pull` for `push`.
-Fork from [here](https://github.com/SKempin/Git-Subtree-Basics/blob/master/README.md)
 
 `git subtree push --prefix subtreeDirectory https://github.com/username/project.git master`
 
@@ -54,3 +53,6 @@ Other than that, they're looking nicer than submodules.
 *Amended/assembled from original articles:*
 1. https://newfivefour.com/git-subtree-basics.html
 2. https://docs.acquia.com/articles/using-git-subtrees-instead-git-submodules
+
+---
+Fork from [here](https://github.com/SKempin/Git-Subtree-Basics/blob/master/README.md)
